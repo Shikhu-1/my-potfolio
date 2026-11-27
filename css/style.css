@@ -1,0 +1,296 @@
+
+/* =================================
+   HARRIET.DEV - PURPLE NEUMORPHIC
+================================= */
+
+:root {
+    --bg: #171326;
+    --surface: #211b36;
+    --surface-light: #2b2345;
+    --purple: #a78bfa;
+    --pink: #ec4899;
+    --blue: #60a5fa;
+    --text: #f5f3ff;
+    --muted: #c4bcd8;
+    --shadow-dark: #100d1c;
+    --shadow-light: #302747;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: linear-gradient(135deg, #171326, #211832, #171326) !important;
+    color: var(--text) !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+/* GENERAL TEXT */
+
+h1, h2, h3, h4 {
+    color: var(--text);
+}
+
+p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+section {
+    position: relative;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: rgba(25, 20, 42, 0.94) !important;
+    border-bottom: 1px solid rgba(167, 139, 250, 0.15);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+nav a {
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--purple) !important;
+}
+
+/* HERO SECTION */
+
+#home {
+    background:
+        radial-gradient(circle at 15% 30%, rgba(139, 92, 246, 0.18), transparent 35%),
+        radial-gradient(circle at 85% 70%, rgba(236, 72, 153, 0.12), transparent 35%);
+}
+
+#home h1 {
+    background: linear-gradient(90deg, #c4b5fd, #f0abfc, #93c5fd);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent !important;
+}
+
+#home img {
+    border: 4px solid rgba(167, 139, 250, 0.7);
+    box-shadow:
+        0 0 25px rgba(167, 139, 250, 0.3),
+        15px 15px 35px var(--shadow-dark),
+        -10px -10px 30px var(--shadow-light);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#home img:hover {
+    transform: translateY(-8px) scale(1.02);
+}
+
+/* SECTION HEADINGS */
+
+section h2 {
+    color: #c4b5fd !important;
+    letter-spacing: 1px;
+}
+
+/* NEUMORPHIC CARDS */
+
+#about .bg-white,
+#services .bg-white,
+#skills .bg-white,
+#projects .bg-white,
+#projects .grid > div,
+#services .grid > div,
+#contact form {
+    background: linear-gradient(145deg, #29223f, #1b162e) !important;
+    border: 1px solid rgba(167, 139, 250, 0.12);
+    border-radius: 20px;
+    box-shadow:
+        9px 9px 20px var(--shadow-dark),
+        -7px -7px 20px var(--shadow-light);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+#projects .grid > div:hover,
+#services .grid > div:hover,
+#about .bg-white:hover,
+#skills .bg-white:hover {
+    transform: translateY(-7px);
+    box-shadow:
+        12px 12px 25px var(--shadow-dark),
+        -8px -8px 22px var(--shadow-light),
+        0 0 15px rgba(167, 139, 250, 0.12);
+}
+
+/* PROJECT IMAGES */
+
+#projects img {
+    transition: transform 0.5s ease;
+}
+
+#projects .grid > div:hover img {
+    transform: scale(1.04);
+}
+
+/* SKILLS */
+
+#skills span,
+#skills li {
+    transition: color 0.3s ease;
+}
+
+#skills span:hover {
+    color: var(--pink);
+}
+
+/* BUTTONS */
+
+button,
+a.inline-block,
+#home a {
+    transition: all 0.3s ease;
+}
+
+button:hover,
+#home a:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.12);
+}
+
+#home a[href="#projects"] {
+    background: linear-gradient(90deg, #7c3aed, #db2777) !important;
+    color: white !important;
+    border: none;
+    box-shadow: 0 5px 20px rgba(124, 58, 237, 0.3);
+}
+
+/* CONTACT FORM */
+
+#contact input,
+#contact textarea {
+    background: #171326 !important;
+    color: var(--text) !important;
+    border: 1px solid rgba(167, 139, 250, 0.3) !important;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    outline: none;
+    border-color: var(--purple) !important;
+    box-shadow: 0 0 12px rgba(167, 139, 250, 0.2);
+}
+
+#contact input::placeholder,
+#contact textarea::placeholder {
+    color: #958ba9;
+}
+
+/* FOOTER */
+
+footer {
+    background: #100d1c !important;
+    border-top: 1px solid rgba(167, 139, 250, 0.15);
+}
+
+footer a:hover {
+    color: var(--purple) !important;
+}
+
+/* BACK TO TOP */
+
+#backToTop {
+    background: linear-gradient(135deg, #7c3aed, #db2777) !important;
+    box-shadow: 0 5px 20px rgba(124, 58, 237, 0.3);
+}
+
+/* ANIMATIONS */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#home img {
+    animation: float 5s ease-in-out infinite;
+}
+
+#home h1,
+#home h2,
+#home p {
+    animation: fadeUp 0.9s ease both;
+}
+
+/* SELECTION */
+
+::selection {
+    background: #8b5cf6;
+    color: white;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: #171326;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(#8b5cf6, #db2777);
+    border-radius: 10px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    section {
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+    }
+
+    #home img {
+        max-width: 250px;
+        margin: auto;
+    }
+
+    #projects .grid > div,
+    #services .grid > div {
+        margin-bottom: 10px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
